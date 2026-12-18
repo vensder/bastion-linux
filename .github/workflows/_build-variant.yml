@@ -19,7 +19,7 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: blue-build/github-action@c295af864f2802fc6aea227507af43d35823db81 # v1.13.0
+      - uses: blue-build/github-action@141f3f31c0f717d697be0bde0ae1660400ffd8e7 # v1.14.2
         with:
           recipe: ${{ inputs.recipe }}
           push: false
@@ -33,7 +33,7 @@ jobs:
       contents: read
       packages: write
     steps:
-      - uses: blue-build/github-action@c295af864f2802fc6aea227507af43d35823db81 # v1.13.0
+      - uses: blue-build/github-action@141f3f31c0f717d697be0bde0ae1660400ffd8e7 # v1.14.2
         with:
           recipe: ${{ inputs.recipe }}
           cosign_private_key: ${{ secrets.COSIGN_PRIVATE_KEY }}
